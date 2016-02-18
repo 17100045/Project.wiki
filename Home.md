@@ -23,3 +23,12 @@ https://www.dropbox.com/sh/ono0eh33g1z3ee7/AADYYDa9rT7xgvUJRtoTgtXya?dl=0
 
 Interview:
 https://www.dropbox.com/s/jsdnm13tby7onu4/Short%20Interview.mp4?dl=0
+
+
+![](![](https://www.dropbox.com/sh/ono0eh33g1z3ee7/AADYYDa9rT7xgvUJRtoTgtXya?dl=0&preview=2016-02-18+20.30.27.jpg))
+
+![](https://www.dropbox.com/sh/ono0eh33g1z3ee7/AADYYDa9rT7xgvUJRtoTgtXya?dl=0&preview=2016-02-18+20.31.03.jpg)
+
+![](https://www.dropbox.com/sh/ono0eh33g1z3ee7/AADYYDa9rT7xgvUJRtoTgtXya?dl=0&preview=2016-02-18+20.31.24.jpg)
+
+![](https://www.dropbox.com/sh/ono0eh33g1z3ee7/AADYYDa9rT7xgvUJRtoTgtXya?dl=0&preview=2016-02-18+20.31.15.jpg)
