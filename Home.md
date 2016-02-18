@@ -18,3 +18,8 @@ As a doctor I want a web application so I can access patients' old medical recor
 Feature: Upload patients' medical record
 As a doctor I want to upload patients' test results, medical records and prescriptions so I have the entire medical record of the patient consolidated at one place.
 
+Mockups:
+https://www.dropbox.com/sh/ono0eh33g1z3ee7/AADYYDa9rT7xgvUJRtoTgtXya?dl=0
+
+Interview:
+https://www.dropbox.com/s/jsdnm13tby7onu4/Short%20Interview.mp4?dl=0
